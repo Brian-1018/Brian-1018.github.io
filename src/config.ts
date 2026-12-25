@@ -1,8 +1,8 @@
 export const siteConfig = {
-  name: "Brian Ma",
+  name: "Zepeng Ma 马泽芃",
   title: "Sports analytics and machine learning",
   description:
-    "Brian Ma (马泽芃) works on football and baseball analytics and machine learning.",
+    "Zepeng Ma (you can call me Brian) works on football and baseball analytics and machine learning.",
   accentColor: "#153e7e",
   // Leave a value empty to hide its icon.
   social: {
